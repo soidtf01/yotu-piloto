@@ -3,11 +3,12 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Yótu — Descargar Piloto Android</title>
+  <title>Yótu — Piloto Cerrado Android</title>
 
+  <!-- Vista previa para WhatsApp -->
   <meta property="og:type" content="website" />
   <meta property="og:title" content="Yótu — Piloto cerrado (Android)" />
-  <meta property="og:description" content="Descarga la versión de prueba de Yótu para Android. Trueque, donaciones y aportes en tu comunidad." />
+  <meta property="og:description" content="Una comunidad que comparte. Intercambia, dona y aporta lo que ya no usas con personas cercanas. Únete a nuestra prueba cerrada en Android." />
   <meta property="og:image" content="https://soidtf01.github.io/yotu-piloto/icon.png" />
   <meta property="og:url" content="https://soidtf01.github.io/yotu-piloto/" />
 
@@ -36,11 +37,27 @@
       width: 96px;
       height: 96px;
       border-radius: 22px;
-      margin-bottom: 16px;
+      margin-bottom: 12px;
       object-fit: cover;
     }
+    .badge {
+      display: inline-block;
+      background: #F6F5EF;
+      color: #28674F;
+      font-size: 12px;
+      font-weight: 600;
+      padding: 5px 12px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+    }
     h1 { margin: 0 0 8px; color: #28674F; font-size: 28px; }
-    p { margin: 0 0 24px; color: #4B5551; line-height: 1.5; font-size: 15px; }
+    .tagline {
+      margin: 0 0 12px;
+      font-weight: 600;
+      color: #252B29;
+      font-size: 16px;
+    }
+    p { margin: 0 0 20px; color: #4B5551; line-height: 1.5; font-size: 14px; }
     .btn {
       display: inline-block;
       background: #28674F;
@@ -55,23 +72,37 @@
     }
     .btn:active { opacity: 0.9; }
     .steps {
-      margin-top: 24px;
+      margin-top: 22px;
       text-align: left;
       background: #F6F5EF;
       border-radius: 12px;
       padding: 14px 16px;
       font-size: 13px;
+      line-height: 1.55;
       color: #4B5551;
     }
     .steps strong { color: #28674F; }
-    .note { margin-top: 14px; font-size: 12px; color: #76807C; }
+    .cta-note {
+      margin-top: 16px;
+      font-size: 13px;
+      color: #28674F;
+      font-weight: 500;
+      line-height: 1.45;
+    }
+    .note { margin-top: 10px; font-size: 12px; color: #76807C; }
   </style>
 </head>
 <body>
   <div class="card">
     <img class="logo" src="icon.png" alt="Logo de Yótu" />
+    <div><span class="badge">Piloto cerrado · Solo por invitación</span></div>
     <h1>yótu</h1>
-    <p>Piloto cerrado para Android. Publica, intercambia, dona y aporta artículos en tu comunidad.</p>
+    <div class="tagline">Lo que no usas, alguien más lo necesita.</div>
+    <p>
+      <strong>Yótu</strong> es una comunidad local para compartir sin dinero real ni anuncios invasivos:
+      publica artículos, haz trueques, dona o aporta con <em>yótus</em> a personas cercanas.
+      Esta es una versión de prueba cerrada: ¡anímate a publicar, probar y ayudarnos a mejorarla!
+    </p>
     <a class="btn" href="https://drive.google.com/uc?export=download&id=1jjR_sWsejqTdlRygK8EffXfSswjxYVZ5">
       Descargar para Android (.apk)
     </a>
@@ -81,6 +112,9 @@
       2. Ábrelo desde tus descargas.<br/>
       3. Si Android lo pide, permite <em>«Instalar apps desconocidas»</em>.<br/>
       4. Si ya tenías Yótu instalado, se actualizará encima sin borrar tu cuenta.
+    </div>
+    <div class="cta-note">
+      Nuestro instrumento es el intercambio. Nuestro propósito es la comunidad.
     </div>
     <div class="note">Solo compatible con Android (aprox. 79 MB).</div>
   </div>
